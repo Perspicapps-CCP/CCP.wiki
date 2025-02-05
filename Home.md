@@ -1,4 +1,12 @@
-# Contenido
+## Integrantes del equipo #3 - Perspicapps
+| Nombre | Correo | Github |
+|-|-|-|
+|Jairo Ivan Bernal Acosta|ji.bernal27@uniandes.edu.co|[jibernal27](https://github.com/jibernal27)|
+|Wilson Andrés Alarcón Cuchigay|w.alarconc@uniandes.edu.co|[walarconc](https://github.com/walarconc)|
+|Andrés Clavijo Rodriguez|a.clavijo1@uniandes.edu.co|[AndresClavijoRo](https://github.com/AndresClavijoRo)|
+|Fabio Camilo López Castellanos|fc.lopez@uniandes.edu.co|[fclopez4](https://github.com/fclopez4)|
+
+## Contenido
 
 - [Vision de arquitectura](https://github.com/Perspicapps-CCP/CCP/wiki/Visi%C3%B3n-de-arquitectura)
 - [Definición de Frameworks y Ambientes](https://github.com/Perspicapps-CCP/CCP/wiki/Definici%C3%B3n-de-Frameworks-y-Ambientes)
