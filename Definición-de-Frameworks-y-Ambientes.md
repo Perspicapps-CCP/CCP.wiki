@@ -15,7 +15,7 @@
 - **Base**: Angular CLI con TypeScript
 - **Internacionalización**: @angular/localize + ngx-translate
 - **Estado Global**: NgRx Store
-- **Estilos**: Angular Material + Tailwind CSS
+- **Estilos**: Angular Material + Tailwind CSS + boostrap
 - **Pruebas unitarias**: Jasmine + Karma para cobertura de código
 - **Pruebas de Integración**: Jasmine para componentes
 
@@ -38,9 +38,10 @@
 - **Base**: Ionic CLI + Angular CLI con TypeScript
 - **Internacionalización**: @angular/localize + ngx-translate
 - **Estado Global**: NgRx Store
-- **UI Components**: Ionic Components + Angular Material
+- **Estilos**: Ionic Components + Angular Material + tailwind css + boostrap
 - **Capacitor**: Para acceso a APIs nativas
 - **Testing**: Jasmine + Karma
+- **Pruebas Integracion**: appium
 
 ## D. Ambiente Cloud (Google Cloud Platform)
 
