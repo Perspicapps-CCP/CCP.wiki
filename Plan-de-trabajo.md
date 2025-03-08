@@ -1,6 +1,7 @@
 # Plan de trabajo
 
-## Tabla de Tareas del Sprint 1
+## Tabla de Tareas del Sprint 1 
+## dos semanas 25/03/2025 - 06/03/2025
 | ID | Título | Prioridad | Estimate |
 | --- | --- | --- | --- |
 | [[HU]-62](https://github.com/Perspicapps-CCP/CCP/issues/206) | Inicio sesión staff | 1 | 3 |
@@ -15,8 +16,11 @@
 | [[HU]-03](https://github.com/Perspicapps-CCP/CCP/issues/182) | Crear vendedor | 10 | 3 |
 | [[HU]-05](https://github.com/Perspicapps-CCP/CCP/issues/186) | Crear plan de venta | 11 | 3 |
 | [[HU]-06](https://github.com/Perspicapps-CCP/CCP/issues/188) | Listar planes de venta | 12 | 2 |
+|||Total Puntos Hostoria|27|
+
 
 ## Tabla de Tareas del Sprint 2
+## dos semanas 07/04/2025 - 27/04/2025
 | ID | Título | Prioridad | Estimate |
 | --- | --- | --- | --- |
 | [[HU]-04](https://github.com/Perspicapps-CCP/CCP/issues/183) | Listar vendedores | 13 | 2 |
@@ -32,8 +36,10 @@
 | [[HU]-61](https://github.com/Perspicapps-CCP/CCP/issues/207) | Iniciar sesión vendedor | 23 | 2 |
 | [[HU]-25](https://github.com/Perspicapps-CCP/CCP/issues/143) | Listar clientes de un vendedor | 24 | 1 |
 | [[HU]-44](https://github.com/Perspicapps-CCP/CCP/issues/120) | Listar rutas | 25 | 2 |
+|||Total Puntos Hostoria|27|
 
 ## Tabla de Tareas del Sprint 3
+## tres semanas 28/04/2025 - 18/05/2025
 | ID | Título | Prioridad | Estimate |
 | --- | --- | --- | --- |
 | [[HU]-45](https://github.com/Perspicapps-CCP/CCP/issues/121) | Filtrar rutas | 26 | 2 |
@@ -54,3 +60,4 @@
 | [[HU]-54](https://github.com/Perspicapps-CCP/CCP/issues/100) | Agregar productos al carro | 41 | 1 |
 | [[HU]-50](https://github.com/Perspicapps-CCP/CCP/issues/19) | Crear pedido | 42 | 3 |
 | [[HU]-51](https://github.com/Perspicapps-CCP/CCP/issues/97) | Consultar lista de pedidos | 43 | 2 |
+|||Total Puntos Hostoria|41|
