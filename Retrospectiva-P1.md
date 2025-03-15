@@ -21,25 +21,28 @@ La retrospectiva se realizó utilizando la metodología DAKI (Drop, Add, Keep, I
 El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó con ideas en las cuatro categorías usando notas adhesivas. Posteriormente, cada uno tuvo 3 votos por sección para escoger los temas mas importantes o que fueran mas relevantes. Una vez votamos las seleccionamos y agrupamos las ideas similares despues empezamos a discutir colectivamente cada punto para llegar a a cuerdos sobre acciones ya concretas
   
 ## Resultado de retrospectiva (Imagenes)
+
 [Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?share_link_id=697898751744)
 
 ### Drop (Eliminar)
-![Drop](https://github.com/user-attachments/assets/9ae45b82-f04f-4e4b-b819-852fa0f85f29)
+
+<img src="https://github.com/user-attachments/assets/9ae45b82-f04f-4e4b-b819-852fa0f85f29" alt="Drop" width="500">
 
 ### Add (Añadir)
-![add](https://github.com/user-attachments/assets/0d87f728-f1cc-49f7-9b7b-fba576407090)
 
+<img src="https://github.com/user-attachments/assets/0d87f728-f1cc-49f7-9b7b-fba576407090" alt="Drop" width="500">
 
 ### Keep (Mantener)
-![Keep](https://github.com/user-attachments/assets/0113add9-7ebe-40f8-b199-927ff45bb6a0)
 
+<img src="https://github.com/user-attachments/assets/0113add9-7ebe-40f8-b199-927ff45bb6a0" alt="Drop" width="500">
 
 ### Improve (Mejorar)
-![Improve ](https://github.com/user-attachments/assets/f6d84166-cc75-4c03-a429-69808ca35f23)
+
+<img src="https://github.com/user-attachments/assets/f6d84166-cc75-4c03-a429-69808ca35f23" alt="Drop" width="500">
 
 ### Acuerdos
-![Acuerdos](https://github.com/user-attachments/assets/4247c1ea-889c-4907-9e2a-b956ea0d6f51)
 
+<img src="https://github.com/user-attachments/assets/4247c1ea-889c-4907-9e2a-b956ea0d6f51" alt="Drop" width="500">
 
 ## Acuerdos Final
 
