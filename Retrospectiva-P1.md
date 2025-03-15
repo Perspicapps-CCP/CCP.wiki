@@ -26,7 +26,9 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 |Drop (Eliminar)|Add (Añadir)|
 |-|-|
 |<img src="https://github.com/user-attachments/assets/9ae45b82-f04f-4e4b-b819-852fa0f85f29" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/0d87f728-f1cc-49f7-9b7b-fba576407090" alt="Drop" width="500">|
+
 |Keep (Mantener)|Improve (Mejorar)|
+|-|-|
 |<img src="https://github.com/user-attachments/assets/0113add9-7ebe-40f8-b199-927ff45bb6a0" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/f6d84166-cc75-4c03-a429-69808ca35f23" alt="Drop" width="500">|
 
 ### Acuerdos
