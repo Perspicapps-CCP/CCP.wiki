@@ -5,7 +5,7 @@
 ![modelos-ccp-dominio](https://github.com/user-attachments/assets/0077e68b-9eb5-4c0e-b4d3-7bd079b504e5)
 
 # Modelo de componentes
-![modelos-ccp-Componentes](https://github.com/user-attachments/assets/94bcf71c-a304-4370-a075-8882808cfed3)
+![modelos-ccp-Componentes](https://github.com/user-attachments/assets/84aaf844-d39c-49bb-9726-354d847a9699)
 
-# Modelo de dominio
-![modelos-ccp-despliegue](https://github.com/user-attachments/assets/df1f70be-3d38-4e5a-a8fe-cd7e5b961150)
+# Modelo de despliegue
+![modelos-ccp-Despliegue](https://github.com/user-attachments/assets/677590ef-157c-4eae-962d-78340cc15de2)
