@@ -8,8 +8,13 @@
 
 ## Contenido
 
+### Proyecto 1
 - [Vision de arquitectura](https://github.com/Perspicapps-CCP/CCP/wiki/Visi%C3%B3n-de-arquitectura)
 - [Definición de Frameworks y Ambientes](https://github.com/Perspicapps-CCP/CCP/wiki/Definici%C3%B3n-de-Frameworks-y-Ambientes)
 - [Capacidad del equipo](https://github.com/Perspicapps-CCP/CCP/wiki/Capacidad-del-equipo)
 - [Plan de trabajo](https://github.com/Perspicapps-CCP/CCP/wiki/Plan-de-trabajo)
 - [Retrospectiva y lecciones aprendidas proyecto 1](https://github.com/Perspicapps-CCP/CCP/wiki/Retrospectiva-P1)
+
+### Proyecto 2
+- [Flujo de trabajo y versionamiento](https://github.com/Perspicapps-CCP/CCP/wiki/Flujo-de-trabajo-y-versionamiento)
+
