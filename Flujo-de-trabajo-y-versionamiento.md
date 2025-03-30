@@ -15,7 +15,7 @@ Tomado de [Development challenges of working with monorepos and multirepos](http
 |---|---|
 | main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
 | hotfix   | En esta rama se realizan correcciones de errores identificados en la rama principal. |
-| feature   | Cada rama contiene la implementación de un microservicio del sistema. |
+| *   | Cada rama contiene la implementación de un feature del sistema. |
 
 ## Versionamiento
 
