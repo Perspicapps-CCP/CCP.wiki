@@ -22,7 +22,18 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
   
 ## Resultado de retrospectiva (Imagenes)
 
+[Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?share_link_id=697898751744)
+|Drop (Eliminar)|Add (Añadir)|
+|-|-|
+|<img src="https://github.com/user-attachments/assets/d1115e43-c311-44de-9181-848a8e95dce0" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/ad64ea2c-b09a-4263-9193-24d42ab356d9" alt="Drop" width="500">|
+
+|Keep (Mantener)|Improve (Mejorar)|
+|-|-|
+|<img src="https://github.com/user-attachments/assets/160e2058-4c24-431f-b930-3bcaa6023cee" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/83a2711e-7e7e-4087-a9ba-5de2bc3b8cf8" alt="Drop" width="500">|
+
 ### Acuerdos
+
+<img src="https://github.com/user-attachments/assets/879b4a2f-213e-4fa7-adf7-4a3591a86a04" alt="Drop" width="500">
 
 - Actualizar estado los jueves antes de las 8pm.
 - Al terminar un feature probarlo en producción
