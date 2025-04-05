@@ -44,3 +44,14 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 - Tener pruebas manuales para antes de la última reunion.
 - Hacer entrega los sábados. 
 
+- Definir responsable de tareas de cierre de semana
+- Tener todo listo antes de la ultima reunion
+- Notificar en el grupo de Whastapp si las APIS cambian
+- Crear una colección de POSTAM compartida
+- Probar los servicios de backend despues de el PR
+- Incluir tareas de entrega como charts, pruebas, creación de documento de entrega, video, demo. ETC
+- Probar los servicios de backend despues de el PR
+- Reiniciar la base de datos en producción cuando haya cambios de schemas.
+- Mantener las reuniones pero hacerlas más cortas
+- Si hay reuniones decir con anticipación que no se puede asistir
+
