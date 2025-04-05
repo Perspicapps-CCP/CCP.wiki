@@ -19,3 +19,4 @@
 ### Proyecto 2
 - [Flujo de trabajo y versionamiento](https://github.com/Perspicapps-CCP/CCP/wiki/Flujo-de-trabajo-y-versionamiento)
 - [Reporte de cobertura](https://perspicapps-ccp.github.io/)
+- [Retrospectiva sprint 1](https://github.com/Perspicapps-CCP/CCP/wiki/Retrospectiva-Sprint-1)
