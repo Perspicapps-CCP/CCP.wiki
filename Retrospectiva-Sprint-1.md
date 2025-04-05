@@ -24,4 +24,12 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 
 ### Acuerdos
 
+- Actualizar estado los jueves antes de las 8pm.
+- Al terminar un feature probarlo en producción
+- Comunicar el estado de tareas usando el tablero de trabajo
+- No dejar todo para ultima hora. Entregar las tareas en el transcurso de la semana idealmente haciendo trabajo diariamente.
+- Tener pruebas manuales para antes de la última reunion.
+- Hacer entrega los sabados. 
+
+
 ## Acuerdos Finales
