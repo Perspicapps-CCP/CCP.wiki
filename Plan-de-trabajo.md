@@ -62,5 +62,5 @@
 | [[HU]-51](https://github.com/Perspicapps-CCP/CCP/issues/97) | Consultar lista de pedidos | 43 | 2 |
 |||Total Puntos Historia|41|
 
-| Total Puntos Historia | 96 |  
+| Total Puntos Historia | 95 |  
 | --- | --- |
