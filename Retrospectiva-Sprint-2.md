@@ -22,36 +22,36 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
   
 ## Resultado de retrospectiva (Imagenes)
 
-[Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?share_link_id=697898751744)
+[Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?moveToWidget=3458764625839477895&cot=14)
 |Drop (Eliminar)|Add (Añadir)|
 |-|-|
-|<img src="https://github.com/user-attachments/assets/d1115e43-c311-44de-9181-848a8e95dce0" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/ad64ea2c-b09a-4263-9193-24d42ab356d9" alt="Drop" width="500">|
+|<img src="https://github.com/user-attachments/assets/c3785640-d739-498f-ade1-a9074721243e" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/dcfbfa82-9697-4804-aacf-e4da9cc56a1b" alt="Add" width="500">|
+
 
 |Keep (Mantener)|Improve (Mejorar)|
 |-|-|
-|<img src="https://github.com/user-attachments/assets/160e2058-4c24-431f-b930-3bcaa6023cee" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/83a2711e-7e7e-4087-a9ba-5de2bc3b8cf8" alt="Drop" width="500">|
+|<img src="https://github.com/user-attachments/assets/2b4e751d-2c21-4ba7-b626-e716425b5df0" alt="Keep" width="500">|<img src="https://github.com/user-attachments/assets/20a7ba13-0a46-42fd-b772-bb5b115a27fd" alt="Mejorar" width="500">|
 
 ### Acuerdos
-
-<img src="https://github.com/user-attachments/assets/879b4a2f-213e-4fa7-adf7-4a3591a86a04" alt="Drop" width="500">
+<img src="https://github.com/user-attachments/assets/77d29c63-a91f-4b85-9693-7b8e559c7fd8" alt="Acuerdos" width="500">
 
 ## Acuerdos Finales
+- Establecer alertas de progreso a mitad del plazo estimado.
+- Comunicar inmediatamente cualquier impedimento que pueda retrasar la entrega.
 
-- Actualizar estado los jueves antes de las 8pm.
-- Al terminar un feature probarlo en producción
-- Comunicar el estado de tareas usando el tablero de trabajo
-- No dejar todo para ultima hora. Entregar las tareas en el transcurso de la semana idealmente haciendo trabajo diariamente.
-- Tener pruebas manuales para antes de la última reunion.
-- Hacer entrega los sábados. 
+- Crear obligatoriamente una rama específica para cada historia de usuario.
+- Prohibir el desarrollo de múltiples historias en una sola rama.
+- Estandarizar la nomenclatura de las ramas: `[HUXX]-[INICIALES-RESPONSABLE]`.
+  - Ejemplos: `HU01-ACR`.
 
-- Definir responsable de tareas de cierre de semana
-- Tener todo listo antes de la ultima reunion
-- Notificar en el grupo de Whastapp si las APIS cambian
-- Crear una colección de POSTAM compartida
-- Probar los servicios de backend despues de el PR
-- Incluir tareas de entrega como charts, pruebas, creación de documento de entrega, video, demo. ETC
-- Probar los servicios de backend despues de el PR
-- Reiniciar la base de datos en producción cuando haya cambios de schemas.
-- Mantener las reuniones pero hacerlas más cortas
-- Si hay reuniones decir con anticipación que no se puede asistir
+- Responder mensajes en un plazo máximo de 2 horas durante horario laboral.
+- Utilizar canales específicos designados: WhatsApp y Teams.
+
+- Dedicar los primeros días exclusivamente a definir las firmas de servicios.
+- Documentar las firmas acordadas en un repositorio compartido.
+- Prohibir cambios en las firmas sin aprobación del equipo.
+
+- Requerir informes de avance 3 horas antes de la reunión.
+- Discutir solo problemas no resueltos durante la semana.
+- Entregar actividades designadas a tiempo.
 
