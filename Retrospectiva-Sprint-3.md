@@ -25,7 +25,8 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 [Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?share_link_id=873590784187)
 |Drop (Eliminar)|Add (Añadir)|
 |-|-|
-|<img src="https://github.com/user-attachments/assets/c3785640-d739-498f-ade1-a9074721243e" alt="Drop" width="500">|<img src="https://github.com/user-attachments/assets/dcfbfa82-9697-4804-aacf-e4da9cc56a1b" alt="Add" width="500">|
+|<img src="https://github.com/user-attachments/assets/c3785640-d739-498f-ade1-a9074721243e" alt="Drop" width="500">|![Eliminar](https://github.com/user-attachments/assets/5b04875c-b0b0-4580-96c3-e101d2d88382)|
+
 
 
 |Keep (Mantener)|Improve (Mejorar)|
