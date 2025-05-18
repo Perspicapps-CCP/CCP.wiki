@@ -27,25 +27,21 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 
 
 ### Acuerdos
-<img src="https://github.com/user-attachments/assets/77d29c63-a91f-4b85-9693-7b8e559c7fd8" alt="Acuerdos" width="500">
+![Acuerdos3](https://github.com/user-attachments/assets/766dacc5-d1ea-44a0-a683-e1b5fd797bdd)
+
 
 ## Acuerdos Finales
-- Establecer alertas de progreso a mitad del plazo estimado.
-- Comunicar inmediatamente cualquier impedimento que pueda retrasar la entrega.
+- Avisar con anticipación si no se llegará a la fecha pactada.
+- Revisar el avance de las tareas a mitad del sprint.
 
-- Crear obligatoriamente una rama específica para cada historia de usuario.
-- Prohibir el desarrollo de múltiples historias en una sola rama.
-- Estandarizar la nomenclatura de las ramas: `[HUXX]-[INICIALES-RESPONSABLE]`.
-  - Ejemplos: `HU01-ACR`.
+- Reinicar la base de datos si la funcionalidad que se entrega lo requiere.
+- Avisar al equipo si la base de datos fue reiniciada.
 
-- Responder mensajes en un plazo máximo de 2 horas durante horario laboral.
-- Utilizar canales específicos designados: WhatsApp y Teams.
+- Revisar el lenguaje en code reviews.
+- Usar el board o herramienta de gestión para ver claramente quién tiene capacidad y puede apoyar a otros..
 
-- Dedicar los primeros días exclusivamente a definir las firmas de servicios.
-- Documentar las firmas acordadas en un repositorio compartido.
-- Prohibir cambios en las firmas sin aprobación del equipo.
+- Aprobar los PR requeridos por cualquier miembro del equipo en el menor tiempo posible.
 
-- Requerir informes de avance 3 horas antes de la reunión.
-- Discutir solo problemas no resueltos durante la semana.
-- Entregar actividades designadas a tiempo.
+- Configurar un formatter automático.
+
 
