@@ -23,15 +23,8 @@ El equipo participó en una sesión de 30 minutos donde cada miembro contribuyó
 ## Resultado de retrospectiva (Imágenes)
 
 [Miro Retrospectiva](https://miro.com/app/board/uXjVIQBilwU=/?share_link_id=873590784187)
-|Drop (Eliminar)|Add (Añadir)|
-|-|-|
-|<img src="https://github.com/user-attachments/assets/c3785640-d739-498f-ade1-a9074721243e" alt="Drop" width="500">|![Eliminar](https://github.com/user-attachments/assets/5b04875c-b0b0-4580-96c3-e101d2d88382)|
+![Retroespectiva3](https://github.com/user-attachments/assets/7138d0fc-110d-48b3-98f0-74f1e13ec37a)
 
-
-
-|Keep (Mantener)|Improve (Mejorar)|
-|-|-|
-|<img src="https://github.com/user-attachments/assets/2b4e751d-2c21-4ba7-b626-e716425b5df0" alt="Keep" width="500">|<img src="https://github.com/user-attachments/assets/20a7ba13-0a46-42fd-b772-bb5b115a27fd" alt="Mejorar" width="500">|
 
 ### Acuerdos
 <img src="https://github.com/user-attachments/assets/77d29c63-a91f-4b85-9693-7b8e559c7fd8" alt="Acuerdos" width="500">
